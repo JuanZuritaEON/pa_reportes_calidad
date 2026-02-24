@@ -1,0 +1,37 @@
+.selectField {
+  padding: 0.1rem 0;
+  -moz-appearance: auto;
+  -webkit-appearance: auto;
+  appearance: auto;
+}
+.selectField option {
+  -webkit-font-family: var(--poppins-regular);
+  -moz-font-family: var(--poppins-regular);
+  font-family: var(--poppins-regular);
+  padding: 0.1rem 0.5rem;
+}
+
+.pa_selectInput_errorText {
+  width: fit-content;
+  background-color: var(--bg-alert-danger);
+  color: var(--font-danger);
+  text-align: justify;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--font-danger);
+  position: absolute;
+  left: 75%;
+  bottom: 10%;
+  z-index: 1;
+  font-size: 0.75rem;
+}
+.pa_selectInput_errorText::after {
+  content: " ";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: var(--font-danger) transparent transparent transparent;
+}

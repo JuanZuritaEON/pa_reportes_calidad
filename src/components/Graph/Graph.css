@@ -1,0 +1,44 @@
+.legendWrapper {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 1.25rem;
+  align-items: center;
+}
+.legendValuesWrap {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+}
+.legendCircle {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+}
+.legendColor1 {
+  & :first-child{background-color: #8884d8;}
+  & :last-child {color: #8884d8;}
+}
+.legendColor2 {
+  & :first-child{background-color: #82ca9d;}
+  & :last-child {color: #82ca9d;}
+}
+
+.title_graph {
+  display: flex;
+  align-self: flex-start;
+  margin: 0 0 0.75rem;
+}
+
+.graph_no {
+  width: 100%;
+  max-width: 100%;
+  height: 40dvh;
+  max-height: 50vh;
+  font-size: 0.8rem;
+}
+
+/* .graph_no:focus, .graph_no:focus-visible, :focus-within {
+  outline: 0;
+  border: none;
+} */

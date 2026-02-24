@@ -1,0 +1,39 @@
+.pa_alert_wrap {
+  display: flex;
+  font-size: 1rem;
+  width: -moz-fit-content;
+  width: fit-content;
+  align-items: center;
+  border-radius: 0.3rem;
+  padding: 0.25rem 0.35rem;
+  justify-content: flex-start;
+  gap: 0.75rem;
+}
+
+.alert_info {
+  fill: var(--baseColor);
+  color: var(--font-blue);
+  border-color: var(--border-light);
+  background-color: var(--bg-light);
+}
+
+.alert_warning {
+  fill: var(--icon-warning);
+  color: var(--font-warning);
+  border-color: var(--border-warning);
+  background-color: var(--bg-alert-warning)
+}
+
+.alert_danger {
+  fill: var(--font-danger);
+  color: var(--font-danger);
+  border-color: var(--border-danger);
+  background-color: var(--bg-alert-danger);
+}
+
+.alert_success {
+  fill: var(--font-success);
+  color: var(--font-success);
+  border-color: var(--border-success);
+  background-color: var(--bg-alert-success);
+}

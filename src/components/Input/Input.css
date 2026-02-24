@@ -1,0 +1,82 @@
+.pa_content_wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.pa_input_label {
+  color: var(--baseColor);
+  font-size: 0.875rem;
+  max-width: 100%;
+}
+
+.pa_input_field {
+  display: flex;
+  align-items: center;
+  border: unset;
+  border-bottom: 0.125rem solid var(--baseColor);
+  background-color: var(--white-color);
+  outline: 0;
+  gap: 0.5rem;
+  max-width: 100%;
+}
+
+.pa_input_class {
+  height: auto;
+  font-size: 0.875rem;
+  color: var(--darker-gray-font);
+  width: 100%;
+  white-space: nowrap;
+  overflow: unset;
+  text-overflow: ellipsis;
+  border: unset;
+  padding: 0;
+  background-color: transparent;
+  font-family: var(--popping-regular);
+  &:focus,
+  &:focus-within,
+  &:focus-visible {
+    box-shadow: unset;
+    background-color: transparent;
+    outline: none;
+  }
+}
+.pa_input_class:disabled {
+  color: var(--gray-font)
+}
+.pa_input_errorText {
+  width: fit-content;
+  background-color: var(--bg-alert-warning);
+  color: var(--font-warning);
+  text-align: justify;
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--font-warning);
+  position: absolute;
+  left: 30%;
+  bottom: 25%;
+  z-index: 10;
+  font-size: 0.75rem;
+}
+.pa_input_errorText::after {
+  content: " ";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border-width: 5px;
+  border-style: solid;
+  border-color: var(--font-warning) transparent transparent transparent;
+}
+
+
+/*////////////////////*/
+.customCard {
+  background: linear-gradient(0deg, var(--bg-hover-button) 0%, var(--white-color) 46%);
+  border-radius: 0.5rem;
+  box-shadow: 8px 7px 10px 2px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  color: var(--light-dark-font);
+  max-width: 100%;
+  word-wrap: break-word;
+}
